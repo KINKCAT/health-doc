@@ -1,0 +1,5 @@
+{
+  "name": "HealthTrack Mock",
+  "description": "A high-fidelity mock healthcare application demonstrating patient and doctor workflows with comprehensive UI details.",
+  "requestFramePermissions": []
+}
